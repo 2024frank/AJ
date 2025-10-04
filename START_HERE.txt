@@ -1,0 +1,28 @@
+🚀 AR MEMORY JOURNAL - QUICK START
+====================================
+
+Your iPhone 16 Pro is perfect for AR! Here's how to build and test:
+
+📖 READ THIS FILE: QUICK_START_iOS.md
+
+It has step-by-step instructions with screenshots guidance.
+
+Or follow these quick steps:
+
+1. Unity Hub should be opening now
+2. Click "Open" → Select this folder
+3. Wait for import (5-10 min)
+4. Follow QUICK_START_iOS.md to create the scene
+5. Build for iOS
+6. Open in Xcode
+7. Deploy to your iPhone 16 Pro!
+
+Need help? All documentation is in:
+- QUICK_START_iOS.md (detailed guide)
+- PHONE_SETUP.md (troubleshooting)
+- README.md (project overview)
+
+🎯 The app will let you place virtual memory pins in real space using AR!
+
+Happy building! 📱✨
+

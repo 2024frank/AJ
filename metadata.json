@@ -1,0 +1,7 @@
+{
+  "name": "AR Memory Journal",
+  "description": "An interactive web-based prototype of the AR Memory Journal mobile app. It allows users to simulate pinning memories to locations and view them in a feed, with AI-generated captions powered by Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
